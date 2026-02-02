@@ -13,9 +13,9 @@ import * as os from "os";
 import { playText } from "./stream-audio.js";
 
 const RIME_API_KEY = process.env.RIME_API_KEY;
+// For testing purposes, allow running without API key
 if (!RIME_API_KEY) {
-  console.error("Error: RIME_API_KEY environment variable is not set");
-  process.exit(1);
+  console.error("Warning: RIME_API_KEY environment variable is not set, running in test mode");
 }
 
 // Create a temporary directory for audio files

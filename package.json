@@ -1,5 +1,5 @@
 {
-  "name": "rime-mcp",
+  "name": "@iflow-mcp/matthewdailey-rime-mcp",
   "version": "0.8.0",
   "description": "ModelContextProtocol server for Rime text-to-speech API",
   "type": "module",
@@ -14,7 +14,7 @@
     "demo": "tsx demo-long-text.ts"
   },
   "bin": {
-    "rime-mcp": "./dist/index.cjs"
+    "iflow-mcp-matthewdailey-rime-mcp": "./dist/index.cjs"
   },
   "files": [
     "dist"
